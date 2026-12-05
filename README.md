@@ -56,12 +56,16 @@
     <!-- Левая колонка (Простые) -->
     <td width="50%" valign="top" style="border: none; padding: 10px; background-color: #21262d; border-radius: 6px;">
       <h3 style="color: white;">Easy:</h3>
-      <a href="https://github.com/sa1mont/Calculator" style="color: #58a6ff;">🧮 Калькулятор</a><br>
+      <a href="https://github.com/sa1mont/Achievement-Alert" style="color: #58a6ff;">🧮 Калькулятор</a><br>
       <a href="https://github.com/sa1mont/Guess-the-number" style="color: #58a6ff;">🎲 Игра "Угадай число"</a><br>
       <a href="https://github.com/sa1mont/Magic-ball-8" style="color: #58a6ff;">🎱 Шар судьбы</a><br>
       <a href="https://github.com/sa1mont/Password-generator" style="color: #58a6ff;">👨‍💻 Генератор паролей</a><br>
       <a href="https://github.com/sa1mont/Caesar-Cipher" style="color: #58a6ff;">🕵️‍♂️ Шифр Цезаря</a><br>
       <a href="https://github.com/sa1mont/To-Do-List-withoutDB" style="color: #58a6ff;">🎯 Менеджер задач (без базы данных)</a><br>
+    </td>
+    <td width="50%" valign="top" style="border: none; padding: 10px; background-color: #21262d; border-radius: 6px;">
+      <h3 style="color: white;">Medium:</h3>
+      <a href="https://github.com/sa1mont/Calculator" style="color: #58a6ff;">🏆 Виджет достижений в игровом стиле</a><br>
     </td>
     <!-- Правая колонка (Сложные) -->
     <td width="50%" valign="top" style="border: none; padding: 10px; background-color: #238636; border-radius: 6px;">
