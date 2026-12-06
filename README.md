@@ -52,7 +52,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,flask,postgres,mysql,redis,docker,kubernetes,git,gitlab,vue,ts&amp;theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,fastapi,flask,postgres,mysql,redis,docker,kubernetes,git,gitlab,vue,ts&amp;theme=light" />
     <img width="700" src="https://skillicons.dev/icons?i=py,fastapi,flask,postgres,mysql,redis,docker,kubernetes,git,gitlab,vue,ts&amp;theme=dark" alt="Python, FastAPI, Flask, PostgreSQL, MySQL, Redis, Docker, Kubernetes, Git, GitLab, Vue and TypeScript" />
   </picture>
