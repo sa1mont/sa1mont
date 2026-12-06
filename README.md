@@ -64,31 +64,20 @@
 
 ## In progress
 
-![TaskForge API WIP](https://img.shields.io/badge/TaskForge%20API%20%C2%B7%20WIP-6655BA?style=flat-square)
-![Olympiad Center Assistant WIP](https://img.shields.io/badge/Olympiad%20Center%20Assistant%20%C2%B7%20WIP-248A79?style=flat-square)
-
-<sub>Exploring: system design · LLM applications · RAG</sub>
-
-## Activity
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sa1mont&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=6087F8&amp;text_color=AAB7C3&amp;icon_color=6087F8&amp;show_icons=true&amp;hide_rank=true&amp;card_width=350" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sa1mont&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=3265DA&amp;text_color=455E6C&amp;icon_color=3265DA&amp;show_icons=true&amp;hide_rank=true&amp;card_width=350" />
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=sa1mont&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=6087F8&amp;text_color=AAB7C3&amp;icon_color=6087F8&amp;show_icons=true&amp;hide_rank=true&amp;card_width=350" alt="Public GitHub activity statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/taskforge-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/taskforge-light.svg" />
+    <img width="390" src="assets/taskforge-dark.svg" alt="TaskForge API — task management backend. Focus: REST API, task lifecycle and data modeling. Work in progress." />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sa1mont&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=AA94F3&amp;text_color=AAB7C3&amp;icon_color=AA94F3&amp;layout=compact&amp;langs_count=6&amp;card_width=350" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sa1mont&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=7257C1&amp;text_color=455E6C&amp;icon_color=7257C1&amp;layout=compact&amp;langs_count=6&amp;card_width=350" />
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sa1mont&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=AA94F3&amp;text_color=AAB7C3&amp;icon_color=AA94F3&amp;layout=compact&amp;langs_count=6&amp;card_width=350" alt="Languages in public repositories, by code volume" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/olympiad-assistant-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/olympiad-assistant-light.svg" />
+    <img width="390" src="assets/olympiad-assistant-dark.svg" alt="Olympiad Center Assistant — MAX chatbot. Course navigation, math, design, programming and Redis. Work in progress." />
   </picture>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sa1mont&amp;bg_color=0D1117&amp;color=9AA9B8&amp;line=49D1B1&amp;point=49D1B1&amp;area=true&amp;area_color=49D1B1&amp;hide_border=true&amp;hide_title=true&amp;height=230&amp;days=31" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sa1mont&amp;bg_color=FFFFFF&amp;color=637786&amp;line=167B71&amp;point=167B71&amp;area=true&amp;area_color=167B71&amp;hide_border=true&amp;hide_title=true&amp;height=230&amp;days=31" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sa1mont&amp;theme=github-compact&amp;area=true&amp;hide_title=true" alt="GitHub contribution activity, last 31 days" />
-</picture>
+<sub>Exploring: system design · LLM applications · RAG</sub>
 
 <details>
   <summary>More</summary>
