@@ -1,102 +1,98 @@
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/JKo6P5QyuFkuhLlfVq/giphy.gif" width="100" />
-</div>
+<!-- Profile header: keep assets/profile-banner.svg in this repository. -->
+![Artemiy — Python Backend Developer](assets/profile-banner.svg)
 
-<h3></h3>
-<h1></h1>
-<div>
-  <div display="inline" align="right">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sa1mont&theme=blue-green" align="left"/>
-    <div id="social-networks">
-      <a href="https://vk.com/sa1monk">
-        <img src="https://img.shields.io/badge/VK-blue?logo=VK&logoColor=white&style=for-the-badge" alt="VK Badge" />
-      </a>
-    </div>
-    <div id="my-gmail">
-      <a href="mailto:sa1montov@gmail.com">
-        <img src="https://img.shields.io/badge/gmail-grey?logo=gmail&logoColor=white&style=for-the-badge" alt="GMAIL Badge" />
-      </a>
-    </div>
-    <div id="my-leetcode">
-      <a href="https://leetcode.com/sa1mont/">
-        <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" />
-      </a>
-    </div>
-    <div id="my-codewars">
-      <a href="https://www.codewars.com/users/sa1mont">
-        <img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=Codewars&logoColor=white" />
-      </a>
-    </div>
-  </div>
-</div>
+<p align="center">
+  <a href="mailto:sa1montov@gmail.com">Email</a> ·
+  <a href="https://vk.com/sa1monk">VK</a> ·
+  <a href="https://leetcode.com/sa1mont/">LeetCode</a> ·
+  <a href="https://www.codewars.com/users/sa1mont">Codewars</a>
+</p>
 
+## About me
 
-<div>
-  <h2>My skills</h2>
-  <h3>100%</h3>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
-  <img src="https://img.shields.io/badge/SQLAlchemy-2.0+-blue?logo=sqlalchemy&style=for-the-badge" />  
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />  
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <h3>50+%</h3>
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <h3>10+%</h3><img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-</div>
+I'm a Python developer with over a year of commercial development experience.
+I build backend services, REST APIs, automation tools and chatbots.
+I'm interested in system design, data modeling and reliable application architecture.
 
-<table width="100%" style="border-collapse: collapse; border: none;">
-  <h2 style="color: white; margin-top: 0;">My projects</h2>
-  <tr style="border: none;">
-    <!-- Левая колонка (Простые) -->
-    <td width="33%" valign="top" style="border: none; padding: 10px; background-color: #21262d; border-radius: 6px;">
-      <h3 style="color: white;">Easy:</h3>
-      <a href="https://github.com/sa1mont/Calculator" style="color: #58a6ff;">🧮 Калькулятор</a><br>
-      <a href="https://github.com/sa1mont/Guess-the-number" style="color: #58a6ff;">🎲 Игра "Угадай число"</a><br>
-      <a href="https://github.com/sa1mont/Magic-ball-8" style="color: #58a6ff;">🎱 Шар судьбы</a><br>
-      <a href="https://github.com/sa1mont/Password-generator" style="color: #58a6ff;">👨‍💻 Генератор паролей</a><br>
-      <a href="https://github.com/sa1mont/Caesar-Cipher" style="color: #58a6ff;">🕵️‍♂️ Шифр Цезаря</a><br>
-      <a href="https://github.com/sa1mont/To-Do-List-withoutDB" style="color: #58a6ff;">🎯 Менеджер задач (без базы данных)</a><br>
+- **Main focus:** Python backend development
+- **Current interests:** system design, background processing, LLM applications and RAG
+- **Beyond the backend:** Vue 3 and TypeScript
+
+## Tech stack
+
+![Python](https://img.shields.io/badge/Python-17303D?style=flat-square&logo=python&logoColor=6EE7D6)
+![FastAPI](https://img.shields.io/badge/FastAPI-17303D?style=flat-square&logo=fastapi&logoColor=6EE7D6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17303D?style=flat-square&logo=postgresql&logoColor=6EE7D6)
+![Redis](https://img.shields.io/badge/Redis-17303D?style=flat-square&logo=redis&logoColor=6EE7D6)
+![Docker](https://img.shields.io/badge/Docker-17303D?style=flat-square&logo=docker&logoColor=6EE7D6)
+
+| Area | Technologies |
+| :--- | :--- |
+| Backend | Python, FastAPI, Flask, Pydantic |
+| Databases & ORM | PostgreSQL, MySQL, SQLite, SQLAlchemy, Alembic |
+| Background jobs & caching | Celery, Redis |
+| Infrastructure | Docker, Docker Compose, Git, GitLab CI/CD |
+| Frontend | Vue 3, TypeScript, JavaScript, HTML, CSS |
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sa1mont/Vaultforge">VaultForge</a></h3>
+      <p>A virtual economy management system.</p>
+      <p><strong>Focus:</strong> backend architecture, economic operations and event-driven features.</p>
     </td>
-    <td width="34%" valign="top" style="border: none; padding: 10px; background-color: #21262d; border-radius: 6px;">
-      <h3 style="color: white;">Medium:</h3>
-      <a href="https://github.com/sa1mont/Achievement-Alert" style="color: #58a6ff;">🏆 Виджет достижений в игровом стиле</a><br>
-      <a href="https://github.com/sa1mont/wallet_service" style="color: #58a6ff;">👛 Cервис для управления балансом пользователей</a><br>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sa1mont/Achievement-Alert">Achievement Alert</a></h3>
+      <p>A customizable game-inspired achievement widget.</p>
+      <p><strong>Focus:</strong> API design, persistent configuration and web integration.</p>
     </td>
-    <!-- Правая колонка (Сложные) -->
-    <td width="33%" valign="top" style="border: none; padding: 10px; background-color: #238636; border-radius: 6px;">
-      <h3 style="color: white; margin-top: 0;">Hard:</h3>
-      <a href="https://github.com/sa1mont/Vaultforge" style="color: #58a6ff;">💰 Cистема управления виртуальной экономикой</a><br>
-      <a style="color: white; text-decoration: none;">📋 TaskForge API (in progress)</a><br>
-      <a style="color: white; text-decoration: none;">🤖 Olympiad Center Assistant in MAX (in progress)</a>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sa1mont/wallet_service">Wallet Service</a></h3>
+      <p>A backend service for managing user balances.</p>
+      <p><strong>Focus:</strong> balance management, business logic and data modeling.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>TaskForge API</h3>
+      <p>A task management backend.</p>
+      <p><strong>In development.</strong></p>
     </td>
   </tr>
 </table>
 
+## Currently building & learning
 
-<div id="profile-views" align="center">
-  <img src="https://komarev.com/ghpvc/?username=sa1mont&style=flat-square&color=blue" alt="" />
-</div>
-<!-- <div id="greeting" align="center">
-  Hi there 👋
-</div> -->
+- **Olympiad Center Assistant** — chatbot for the educational center on MAX.
+- **TaskForge API** — improving the task management service.
+- **LLM applications & RAG** — exploring document retrieval and grounded answers.
 
-<!--
-**sa1mont/sa1mont** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## More from the workshop
 
-Here are some ideas to get you started:
+<details>
+  <summary>Early projects and programming exercises</summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Calculator](https://github.com/sa1mont/Calculator)
+- [Guess the Number](https://github.com/sa1mont/Guess-the-number)
+- [Magic Ball 8](https://github.com/sa1mont/Magic-ball-8)
+- [Password Generator](https://github.com/sa1mont/Password-generator)
+- [Caesar Cipher](https://github.com/sa1mont/Caesar-Cipher)
+- [To-Do List without Database](https://github.com/sa1mont/To-Do-List-withoutDB)
+
+</details>
+
+<details>
+  <summary>Language statistics</summary>
+
+  <!-- Optional third-party widget; the rest of the profile does not depend on it. -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sa1mont&amp;layout=compact&amp;theme=blue-green&amp;hide_border=true" alt="Language statistics for public repositories" />
+
+</details>
+
+---
+
+<p align="center">
+  <sub>Build. Learn. Iterate.</sub>
+</p>
