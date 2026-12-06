@@ -71,7 +71,7 @@
     <!-- Правая колонка (Сложные) -->
     <td width="33%" valign="top" style="border: none; padding: 10px; background-color: #238636; border-radius: 6px;">
       <h3 style="color: white; margin-top: 0;">Hard:</h3>
-      <a href="https://github.com/sa1mont/Vaultforge" style="color: #58a6ff;">💰 Cистема управления виртуальной экономикой</a> (in progress)<br>
+      <a href="https://github.com/sa1mont/Vaultforge" style="color: #58a6ff;">💰 Cистема управления виртуальной экономикой</a><br>
       <a style="color: white; text-decoration: none;">📋 TaskForge API (in progress)</a><br>
       <a style="color: white; text-decoration: none;">🤖 Olympiad Center Assistant in MAX (in progress)</a>
     </td>
