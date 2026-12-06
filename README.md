@@ -13,7 +13,6 @@
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,fastapi,postgres,redis,docker,git,vue,ts&amp;theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,fastapi,postgres,redis,docker,git,vue,ts&amp;theme=light" />
   <img width="440" src="https://skillicons.dev/icons?i=py,fastapi,postgres,redis,docker,git,vue,ts&amp;theme=dark" alt="Python, FastAPI, PostgreSQL, Redis, Docker, Git, Vue 3, TypeScript" />
 </picture>
