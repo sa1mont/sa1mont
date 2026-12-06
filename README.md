@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img width="100%" src="assets/header-dark.svg" alt="Artemiy — Python Backend Developer. APIs, data and automation." />
+  <img width="100%" src="assets/header-dark.svg" alt="Artemy — Python Backend Developer. APIs, data and automation." />
 </picture>
 
 <sub>1+ year of commercial development experience</sub>
