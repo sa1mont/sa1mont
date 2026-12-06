@@ -25,7 +25,6 @@
 <sub><strong>Infrastructure &amp; frontend</strong></sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,git,gitlab,vue,ts&amp;theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,git,gitlab,vue,ts&amp;theme=light" />
   <img width="330" src="https://skillicons.dev/icons?i=docker,kubernetes,git,gitlab,vue,ts&amp;theme=dark" alt="Docker, Kubernetes, Git, GitLab, Vue 3, TypeScript" />
 </picture>
