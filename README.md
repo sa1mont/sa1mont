@@ -91,5 +91,4 @@
   - [Password Generator](https://github.com/sa1mont/Password-generator)
   - [Caesar Cipher](https://github.com/sa1mont/Caesar-Cipher)
   - [To-Do List without Database](https://github.com/sa1mont/To-Do-List-withoutDB)
-
 </details>
