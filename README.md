@@ -45,7 +45,6 @@
 | [**VaultForge**](https://github.com/sa1mont/Vaultforge) | Inventory and economy engine · outbox · idempotency |
 | [**Achievement Alert**](https://github.com/sa1mont/Achievement-Alert) | Customizable achievement widget · API |
 | [**Wallet Service**](https://github.com/sa1mont/wallet_service) | User balance management |
-
 </details>
 
 ## Stack
